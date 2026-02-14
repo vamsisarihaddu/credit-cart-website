@@ -1,0 +1,38 @@
+<svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#020617;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="40%" cy="30%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="80%" cy="70%">
+      <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Base background -->
+  <rect width="1200" height="800" fill="url(#bgGradient)"/>
+  
+  <!-- Glowing overlays -->
+  <circle cx="300" cy="200" r="400" fill="url(#glow1)"/>
+  <circle cx="1000" cy="600" r="350" fill="url(#glow2)"/>
+  
+  <!-- VB Logo Text (simplified) -->
+  <g opacity="0.08" transform="translate(600, 350)">
+    <!-- Large VB text in background -->
+    <text x="0" y="0" font-size="320" font-weight="900" fill="#3b82f6" text-anchor="middle" font-family="Arial, sans-serif" letter-spacing="20">VB</text>
+    <text x="0" y="100" font-size="80" font-weight="300" fill="#f59e0b" text-anchor="middle" font-family="Arial, sans-serif">FINSERV</text>
+  </g>
+  
+  <!-- Decorative shapes with gradients -->
+  <circle cx="150" cy="100" r="80" fill="none" stroke="#3b82f6" stroke-width="2" opacity="0.2"/>
+  <circle cx="1080" cy="720" r="120" fill="none" stroke="#f59e0b" stroke-width="2" opacity="0.2"/>
+  
+  <!-- Accent line -->
+  <line x1="0" y1="0" x2="1200" y2="0" stroke="#3b82f6" stroke-width="1" opacity="0.1"/>
+</svg>
