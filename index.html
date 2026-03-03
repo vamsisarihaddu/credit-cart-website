@@ -36,6 +36,11 @@
         <!-- LEFT SIDE -->
         <div class="left">
             <div class="badge">❤️ No.1 Ranked in Hyderabad</div>
+            <div class="highlight">
+                <span class="glow-ring"></span>
+                <span class="highlight-icon">🏆</span>
+                <strong>1CR+ amount disbursed successfully!</strong>
+            </div>
             <h1>Hyderabad's Trusted Credit Card Service.</h1>
             <p>
                 Immediate cash liquidity with 100% security.
@@ -194,6 +199,24 @@
             // also scroll on ArrowDown
             document.addEventListener('keydown', function(e){ if(e.key === 'ArrowDown'){ const features = document.getElementById('features'); if(features) features.scrollIntoView({behavior:'smooth'}); }});
         })();
+    </script>
+
+    <script>
+        // generate confetti inside highlight element only
+        function makeConfetti(){
+            const hl = document.querySelector('.highlight');
+            if(!hl) return;
+            const rect = hl.getBoundingClientRect();
+            const c = document.createElement('div');
+            c.className = 'confetti';
+            c.style.background = `hsl(${Math.random()*360},90%,60%)`;
+            // position relative to highlight
+            c.style.left = Math.random() * (rect.width - 10) + 'px';
+            c.style.top = Math.random() * 20 + 'px';
+            hl.appendChild(c);
+            c.addEventListener('animationend', ()=> c.remove());
+        }
+        setInterval(makeConfetti, 200);
     </script>
 
     <!-- FOOTER -->
